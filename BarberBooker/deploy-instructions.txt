@@ -1,0 +1,28 @@
+🚀 DEPLOY AUTOMÁTICO - RAILWAY
+================================
+
+1. Acesse: https://railway.app
+2. Faça login e clique "New Project"
+3. Selecione "Deploy from GitHub repo" 
+4. Conecte este repositório
+
+CONFIGURAÇÃO AUTOMÁTICA:
+✅ railway.json - Configuração do Railway
+✅ Procfile - Comando de inicialização  
+✅ nixpacks.toml - Build configuration
+✅ package.json - Dependências Node.js
+
+APÓS O DEPLOY:
+1. Copie a URL gerada (ex: https://abc123.railway.app)
+2. Substitua nos arquivos JS:
+   - admin.js (linha 5): 'https://your-backend-app.railway.app'  
+   - script.js (linha 5): 'https://your-backend-app.railway.app'
+3. Faça upload dos arquivos atualizados no Netlify
+
+BANCO DE DADOS:
+- Railway criará PostgreSQL automaticamente
+- Variáveis serão configuradas automaticamente
+
+CREDENCIAIS ADMIN:
+Usuário: NandoCorte
+Senha: Nando.Cortegrau

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nando Corte - Barbearia</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1><i class="fas fa-cut"></i> Nando Corte</h1>
+            <p>Sua barbearia de confiança</p>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="hero">
+                <h2>Agende seu horário</h2>
+                <p>Serviços profissionais de corte e barba</p>
+            </section>
+
+            <section class="barber-profile">
+                <div class="profile-container">
+                    <div class="profile-image">
+                        <img src="fernando-profile.jpg" alt="Fernando Ferreira - Barbeiro Profissional">
+                        <div class="instagram-badge">
+                            <i class="fab fa-instagram"></i>
+                            @nando_new_hair
+                        </div>
+                    </div>
+                    <div class="profile-info">
+                        <h3>Fernando Ferreira <span class="emoji">💇‍♂️</span></h3>
+                        <p class="profession">Barbeiro Profissional</p>
+                        <div class="stats">
+                            <div class="stat">
+                                <strong>4.702</strong>
+                                <span>Seguidores</span>
+                            </div>
+                            <div class="stat">
+                                <strong>287</strong>
+                                <span>Seguindo</span>
+                            </div>
+                        </div>
+                        <p class="description">
+                            Profissional especializado em cortes modernos e clássicos, barba e bigode. 
+                            Localizado em Dona Inês. Agende seu horário e tenha o melhor cuidado com seu visual!
+                        </p>
+                        <div class="location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Dona Inês - PB</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="booking-form-section">
+                <div class="form-container">
+                    <h3>Fazer Agendamento</h3>
+                    <form id="bookingForm" class="booking-form">
+                        <div class="form-group">
+                            <label for="name">Nome Completo *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Telefone *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="(11) 99999-9999">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Serviço *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Selecione o serviço</option>
+                                <option value="corte">Corte de Cabelo</option>
+                                <option value="barba">Barba</option>
+                                <option value="corte-barba">Corte + Barba</option>
+                                <option value="sobrancelha">Sobrancelha</option>
+                                <option value="bigode">Bigode</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Data *</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="time">Horário *</label>
+                                <select id="time" name="time" required>
+                                    <option value="">Selecione o horário</option>
+                                    <option value="08:00">08:00</option>
+                                    <option value="08:30">08:30</option>
+                                    <option value="09:00">09:00</option>
+                                    <option value="09:30">09:30</option>
+                                    <option value="10:00">10:00</option>
+                                    <option value="10:30">10:30</option>
+                                    <option value="11:00">11:00</option>
+                                    <option value="11:30">11:30</option>
+                                    <option value="14:00">14:00</option>
+                                    <option value="14:30">14:30</option>
+                                    <option value="15:00">15:00</option>
+                                    <option value="15:30">15:30</option>
+                                    <option value="16:00">16:00</option>
+                                    <option value="16:30">16:30</option>
+                                    <option value="17:00">17:00</option>
+                                    <option value="17:30">17:30</option>
+                                    <option value="18:00">18:00</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="notes">Observações</label>
+                            <textarea id="notes" name="notes" placeholder="Alguma observação especial?"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-calendar-plus"></i>
+                            Agendar Horário
+                        </button>
+                    </form>
+                </div>
+            </section>
+
+            <section class="portfolio">
+                <h3>Trabalhos do Fernando</h3>
+                <p class="portfolio-subtitle">Confira alguns dos nossos cortes realizados</p>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="corte1.jpg" alt="Corte realizado por Fernando" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="corte2.jpg" alt="Corte realizado por Fernando" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="corte3.jpg" alt="Corte realizado por Fernando" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="corte4.jpg" alt="Corte realizado por Fernando" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="corte5.jpg" alt="Corte realizado por Fernando" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="corte6.jpg" alt="Corte realizado por Fernando" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="corte7.jpg" alt="Corte realizado por Fernando" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="corte8.jpg" alt="Corte realizado por Fernando" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="corte9.jpg" alt="Corte realizado por Fernando" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="corte10.jpg" alt="Corte realizado por Fernando" loading="lazy">
+                    </div>
+                </div>
+            </section>
+
+            <section class="services">
+                <h3>Nossos Serviços</h3>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fas fa-cut"></i>
+                        <h4>Corte de Cabelo</h4>
+                        <p>Cortes modernos e clássicos</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-user"></i>
+                        <h4>Barba</h4>
+                        <p>Aparar e modelar barba</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-scissors"></i>
+                        <h4>Corte + Barba</h4>
+                        <p>Combo completo</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-eye"></i>
+                        <h4>Sobrancelha</h4>
+                        <p>Design e modelagem</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Nando Corte Barbearia. Todos os direitos reservados.</p>
+            <a href="admin.html" class="admin-link">Área Administrativa</a>
+        </div>
+    </footer>
+
+    <div id="notification" class="notification"></div>
+    <script src="script.js"></script>
+</body>
+</html>
